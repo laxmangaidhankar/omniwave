@@ -1,0 +1,21 @@
+{
+  "name": "project-omniwave",
+  "version": "1.0.0",
+  "description": "Project OmniWave: Zero-Hardware 4G/5G Microwave Telemetry Atmospheric Radar & Flash Flood Intelligence",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "node -e \"console.log('Run server and client concurrently or via respective folders')\""
+  },
+  "keywords": [
+    "cml-radar",
+    "pinn",
+    "gnn",
+    "5g-telecom",
+    "flash-flood-prediction",
+    "microwave-attenuation",
+    "mern-stack"
+  ],
+  "author": "OmniWave Consortium",
+  "license": "Apache-2.0"
+}
